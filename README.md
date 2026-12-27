@@ -3,7 +3,7 @@
 App de gastos, despesas e entradas.
 PWA instalável, dados no aparelho, lembretes por Web Push.
 
-Versão atual: v1.0.0 (beta, não publicada)
+Versão atual: v1.0.0
 
 ## Estrutura
 
